@@ -1,0 +1,25 @@
+{
+  "name": "governance",
+  "version": "0.1.0",
+  "kind": "agent_protocol",
+  "repeated_pain": [
+    "observe",
+    "understand_cause",
+    "define_rule",
+    "add_small_guard",
+    "verify",
+    "remove_when_no_longer_useful"
+  ],
+  "change_boundary": [
+    "proposal",
+    "review",
+    "authorization",
+    "change",
+    "readback"
+  ],
+  "rules": [
+    "A proposal is not an accepted fact.",
+    "A passing check is not authorization for a side effect.",
+    "Preserve an audit trail for consequential changes."
+  ]
+}

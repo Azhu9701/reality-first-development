@@ -1,0 +1,26 @@
+{
+  "observed_reality": "Synthetic example: a parser returns the same empty value for invalid input and valid empty input.",
+  "user_value": "Callers can handle malformed input without guessing what an empty result means.",
+  "minimal_useful_data": {
+    "exists": true,
+    "source": "fictional parser contract and test cases created only for this example",
+    "fields": ["input", "result", "error_kind", "caller", "check"],
+    "missing": ["a boundary case for empty input"]
+  },
+  "fundamentals": {
+    "identity": "The parser contract is identified by its documented input and result types.",
+    "time": "The behavior is tied to the version under review.",
+    "evidence": "A reproducible test case is needed before changing the shared behavior.",
+    "null_semantics": "Invalid input is distinct from a valid empty result.",
+    "lifecycle": "reported -> reproduced -> fixed -> guarded",
+    "authority": "The shared parser contract applies to all its callers."
+  },
+  "change_type": "software",
+  "smallest_effective_change": "Return one explicit error for invalid input and add a regression case.",
+  "deferred_abstractions": ["parser framework", "new error package"],
+  "validation": {
+    "required_checks": ["run the focused regression check", "confirm valid empty input is unchanged"],
+    "evidence_readback": "The invalid input produces the documented error."
+  },
+  "success_criteria": ["Callers can distinguish invalid from empty input", "Existing valid behavior is preserved"]
+}

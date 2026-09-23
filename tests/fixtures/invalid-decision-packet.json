@@ -1,0 +1,22 @@
+{
+  "observed_reality": "Synthetic invalid example: a proposal omits the evidence description.",
+  "user_value": "A proposal without evidence should be caught before review.",
+  "minimal_useful_data": {
+    "exists": true,
+    "source": "fictional issue description",
+    "fields": ["problem"]
+  },
+  "fundamentals": {
+    "identity": "item",
+    "time": "unknown",
+    "evidence": "",
+    "null_semantics": "unknown",
+    "lifecycle": "proposed",
+    "authority": "unknown"
+  },
+  "change_type": "governance",
+  "smallest_effective_change": "add a rule",
+  "deferred_abstractions": [],
+  "validation": {"required_checks": ["review"]},
+  "success_criteria": ["the missing evidence is detected"]
+}

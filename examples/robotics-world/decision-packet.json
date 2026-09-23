@@ -1,0 +1,26 @@
+{
+  "observed_reality": "Synthetic example: a fictional robot model card and a fictional test note report different payload values under different test conditions.",
+  "user_value": "An Agent can preserve both claims and identify the conditions that need review instead of selecting one value by guesswork.",
+  "minimal_useful_data": {
+    "exists": true,
+    "source": "two fictional documents included only as an illustrative scenario; no real company or robot is described",
+    "fields": ["model_identity", "payload_value", "unit", "test_condition", "source_ref", "observed_at"],
+    "missing": ["a comparable test condition", "independent review of both documents"]
+  },
+  "fundamentals": {
+    "identity": "Both documents refer to the same fictional model identity.",
+    "time": "Each value must retain its own observation time and validity context.",
+    "evidence": "Each value remains attached to the document and condition that support it.",
+    "null_semantics": "A missing comparable condition means unknown, not that either value is false.",
+    "lifecycle": "observed -> proposed -> reviewed -> resolved or retained as conflict",
+    "authority": "An Agent may submit evidence for review but cannot approve a canonical value."
+  },
+  "change_type": "data",
+  "smallest_effective_change": "Keep both values as separate evidence-backed proposals with their test conditions.",
+  "deferred_abstractions": ["automatic payload ranking", "cross-model performance scoring"],
+  "validation": {
+    "required_checks": ["confirm each proposal references its source", "confirm the test conditions remain distinct"],
+    "evidence_readback": "The reviewed record links each value to its original fictional source and condition."
+  },
+  "success_criteria": ["No value is silently selected", "The unresolved comparison is visible to a reviewer"]
+}

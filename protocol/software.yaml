@@ -1,0 +1,13 @@
+{
+  "name": "software",
+  "version": "0.1.0",
+  "kind": "agent_protocol",
+  "rules": [
+    "Build the smallest useful tool.",
+    "Prefer fast feedback and local verification.",
+    "Run checks that match the changed surface.",
+    "Treat automated checks as evidence about code, not proof about the represented world.",
+    "Do not add a platform or abstraction without a real consumer."
+  ],
+  "change_types": ["data", "model", "software", "governance"]
+}

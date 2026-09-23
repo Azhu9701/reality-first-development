@@ -1,0 +1,25 @@
+{
+  "name": "modeling",
+  "version": "0.1.0",
+  "kind": "agent_protocol",
+  "order": [
+    "observed_reality",
+    "minimal_useful_data",
+    "fundamentals",
+    "relationships",
+    "model"
+  ],
+  "fundamentals": [
+    "identity",
+    "time",
+    "evidence",
+    "null_semantics",
+    "lifecycle",
+    "authority"
+  ],
+  "rules": [
+    "Do not force observations into an existing model when they do not fit.",
+    "Preserve unknown, conflicting, and superseded observations.",
+    "Add abstractions after a stable repeated pattern is observed."
+  ]
+}

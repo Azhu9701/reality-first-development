@@ -1,0 +1,33 @@
+{
+  "name": "reality-first",
+  "version": "0.1.0",
+  "kind": "agent_protocol",
+  "principles": [
+    "Reality before abstraction.",
+    "Practice before architecture.",
+    "Contradictions drive evolution."
+  ],
+  "loop": [
+    "observed_reality",
+    "minimal_useful_data",
+    "fundamentals",
+    "relationships_and_model",
+    "smallest_effective_change",
+    "focused_verification",
+    "real_use",
+    "contradictions_and_revision"
+  ],
+  "default_actions": [
+    "inspect_current_state",
+    "state_uncertainty",
+    "reuse_existing_contracts",
+    "choose_smallest_effective_change",
+    "verify_the_changed_surface"
+  ],
+  "stop_conditions": [
+    "user_value_is_not_clear",
+    "required_evidence_is_missing",
+    "success_criteria_cannot_be_checked",
+    "authority_for_a_side_effect_is_missing"
+  ]
+}
