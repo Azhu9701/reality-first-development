@@ -29,4 +29,16 @@ Use this workflow before making a non-trivial change to software or a model of t
 - Report what was observed, changed, verified, and left unknown.
 - If evidence or success criteria are missing, stop at a proposal and state the gap.
 
+## Applying 100× Thinking
+
+Apply the portable engineering principles in [AGENTS.md](AGENTS.md). For a significant bottleneck, recurring failure or architectural duplication:
+
+1. Establish a baseline: define the useful outcome, workload, measurement conditions, costs and non-negotiable invariants.
+2. Compare the status quo, the smallest effective correction and a more fundamental alternative when warranted. Look for unnecessary work, duplicate authority, avoidable coordination and algorithmic bottlenecks. Keep the search proportional to expected value.
+3. Choose a falsifiable hypothesis and an authorized, reversible experiment. Use existing interfaces and test infrastructure before introducing new ones.
+4. Measure under comparable conditions. Include relevant quality, latency, throughput, cost or human effort; never trade away required functionality, evidence or safety to improve a metric.
+5. Record the measured result, unresolved uncertainty and recovery conditions. If a recurring class of failures can be prevented, encode the invariant in an existing test, tool or workflow.
+
+A 100× improvement is an invitation to challenge assumptions, not a promise. An unsuccessful experiment or a justified decision to retain the existing design is a valid outcome.
+
 For a structured record of a non-trivial decision, use [`schemas/decision.schema.json`](schemas/decision.schema.json). The packet records reasoning and checks; it does not grant write authority.
